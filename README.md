@@ -1,87 +1,28 @@
-# 純淨播放器 · 纯净播放器 · Pure Player
-
-一款輕量 Android 視頻播放器，專注畫質增強同流暢播放。
-一款轻量 Android 视频播放器，专注画质增强与流畅播放。
-A lightweight Android video player focused on picture enhancement and smooth playback.
-
-**最新版本 Latest version: v4.6** · Android 8.0+ · 零權限 Zero permissions
-
-[繁體中文](#繁體中文) · [简体中文](#简体中文) · [English](#english)
-
----
+# 純淨播放器 · 纯净播放器 · Pure Player v5.0
 
 ## 繁體中文
-
-### v4.6 更新
-- 流暢度優化：面板開關、清單捲動更順；面板開住時暫時降低渲染負荷，閂面板即刻回復全畫質，畫質設定不變。
-- （v4.5）App 改名「純淨播放器」，新增簡體中文介面；主設定語言循環：繁體中文 → 简体中文 → English。
-- 桌面圖示名跟隨語言：純淨播放器／纯净播放器／Pure Player。切換後桌面名可能要等一陣先更新，個別啟動器位置可能重置，舊捷徑可能要重新加入。
-
-### 功能
-- **SDR 轉 HDR 增強**：即時色調映射同色彩增強，強度、高光、暗部微調，按住睇原畫對比。係 SDR 內容嘅 HDR 增強，唔係原生 HDR，真正 HDR 輸出視乎裝置螢幕。
-- **增線升頻**：進階／標準／關，shader 銳化同細節增強，唔係 AI 超解像模型。
-- **畫面補幀**：關／柔和／強幀混合平滑，快速動作可能有輕微殘影。
-- **播放**：本機影片多選／資料夾、播放清單、記住進度、拖動預覽、±10 秒、雙擊快進快退、0.5–2x 倍速、音量／亮度手勢、全螢幕、畫面比例、循環、AB 重複、字幕軌／音軌、PiP、截圖。
-- **音效增強**：原聲／對白清晰／電影／夜晚／音樂預設，增益／低音／環繞／壓縮調節，按住聽原聲對比。
-- **主設定**：繁體／简体／English、時鐘、電池百分比。
-- **支持開發**：可自願捐贈（香港支付寶／微信支付），唔係購買、唔換取特權、所有功能唔鎖、唔捐照用齊。
-
-### 安裝
-1. 去 [Releases](../../releases) 下載最新 `PurePlayer-v4.6.apk`。
-2. 開啟 APK，允許「安裝未知應用程式」後安裝。
-3. 之後新版直接覆蓋安裝，唔使刪舊版。
-
-### 限制與私隱
-唔支援 DASH／HLS 網絡串流、外部字幕檔；格式視乎手機解碼器。零權限，影片只喺本機播放，唔收集、唔上傳任何資料。
-
----
+今次更新：新增 USB 手指讀取，手機／平板／電視都得，仍然零權限。
+- 主畫面、頂欄同設定新增「🔌 USB 手指」：插好手指或流動硬碟，喺系統選擇器授權一次，之後記住並自動掃描影片同同名字幕（包括子資料夾）。
+- 設定有「重開 USB 手指」；拔走再插返，撳一下重新掃描。
+- 電視／投影機用遙控喺系統選擇器揀；部機冇檔案選擇器或唔支援 USB 儲存時，用檔案管理員揀影片再用本 App 開啟。
+- AI 自動（保守清晰優先）／手動 21 滑桿、Shader 超解像、補幀等全部保留。
+安裝：下載 `PurePlayer-v5.0.apk`，可覆蓋舊版升級，Android 8.0+。
+限制：唔支援 DASH／HLS；AI 自動係場景分析唔係 AI 模型；SDR 轉 HDR 係即時增強唔係原生 HDR；USB 讀取視乎裝置系統支援。
 
 ## 简体中文
-
-### v4.6 更新
-- 流畅度优化：面板开关、列表滚动更顺；面板打开时暂时降低渲染负荷，关闭面板立即恢复全画质，画质设置不变。
-- （v4.5）App 改名「纯净播放器」，新增简体中文界面；主设置语言循环：繁體中文 → 简体中文 → English。
-- 桌面图标名跟随语言：純淨播放器／纯净播放器／Pure Player。切换后桌面名可能需要稍等才更新，个别启动器位置可能重置，旧快捷方式可能需要重新添加。
-
-### 功能
-- **SDR 转 HDR 增强**：实时色调映射与色彩增强，强度、高光、暗部微调，按住查看原画对比。这是 SDR 内容的 HDR 增强，不是原生 HDR，真正 HDR 输出取决于设备屏幕。
-- **增线升频**：进阶／标准／关，shader 锐化与细节增强，不是 AI 超分辨率模型。
-- **画面补帧**：关／柔和／强帧混合平滑，快速动作可能有轻微残影。
-- **播放**：本地视频多选／文件夹、播放列表、记住进度、拖动预览、±10 秒、双击快进快退、0.5–2x 倍速、音量／亮度手势、全屏、画面比例、循环、AB 重复、字幕轨／音轨、PiP、截图。
-- **音效增强**：原声／对白清晰／电影／夜晚／音乐预设，增益／低音／环绕／压缩调节，按住听原声对比。
-- **主设置**：繁體／简体／English、时钟、电池百分比。
-- **支持开发**：可自愿捐赠（香港支付宝／微信支付），不是购买、不换取特权、所有功能不锁、不捐赠也可完整使用。
-
-### 安装
-1. 到 [Releases](../../releases) 下载最新 `PurePlayer-v4.6.apk`。
-2. 打开 APK，允许「安装未知应用」后安装。
-3. 以后新版直接覆盖安装，无需删除旧版。
-
-### 限制与隐私
-不支持 DASH／HLS 网络串流、外部字幕文件；格式取决于手机解码器。零权限，视频只在本地播放，不收集、不上传任何数据。
-
----
+本次更新：新增 USB 盘读取，手机／平板／电视都行，仍然零权限。
+- 主画面、顶栏与设置新增「🔌 USB 手指」：插好 U 盘或移动硬盘，在系统选择器授权一次，之后记住并自动扫描视频与同名字幕（含子文件夹）。
+- 设置有「重开 USB 手指」；拔下再插回，点一下重新扫描。
+- 电视／投影机用遥控在系统选择器选；设备没有文件选择器或不支持 USB 存储时，用文件管理器选视频再用本 App 打开。
+- AI 自动（保守清晰优先）／手动 21 滑杆、Shader 超分辨率、补帧等全部保留。
+安装：下载 `PurePlayer-v5.0.apk`，可覆盖旧版升级，Android 8.0+。
+限制：不支持 DASH／HLS；AI 自动是场景分析不是 AI 模型；SDR 转 HDR 是实时增强不是原生 HDR；USB 读取取决于设备系统支持。
 
 ## English
-
-### What's new in v4.6
-- Smoothness improvements: panels and list scrolling feel lighter; rendering load is temporarily reduced while a panel is open and full quality returns as soon as it closes. Picture settings are unchanged.
-- (v4.5) Renamed to **Pure Player**, with a new Simplified Chinese interface. Language cycles in settings: Traditional Chinese → Simplified Chinese → English.
-- The launcher name follows the language: 純淨播放器 / 纯净播放器 / Pure Player. After switching, the launcher label may take a while to update, its position may reset on some launchers, and old shortcuts may need to be re-added.
-
-### Features
-- **SDR to HDR enhancement**: real-time tone mapping and colour enhancement with intensity, highlight and shadow tuning, plus press-and-hold original comparison. HDR enhancement of SDR content, not native HDR; true HDR output depends on your display.
-- **Upscaling**: Advanced / Standard / Off shader sharpening and detail enhancement, not an AI super-resolution model.
-- **Frame interpolation**: Off / Soft / Strong frame-blending smoothing; fast motion may show slight ghosting.
-- **Playback**: local videos (multiple / folder), playlist, resume, scrubbing preview, ±10s, double-tap seek, 0.5–2x speed, volume/brightness gestures, fullscreen, aspect ratio, loop, A-B repeat, subtitle/audio tracks, PiP, screenshot.
-- **Audio enhancement**: Original / Dialogue / Movie / Night / Music presets with gain, bass, surround and compression, press-and-hold original comparison.
-- **Settings**: Traditional / Simplified Chinese / English, clock, battery percentage.
-- **Support development**: voluntary donation via Alipay HK / WeChat Pay. Not a purchase, no perks, no locked features.
-
-### Install
-1. Download the latest `PurePlayer-v4.6.apk` from [Releases](../../releases).
-2. Open the APK and allow "Install unknown apps".
-3. Future versions install over the old one; no need to uninstall.
-
-### Limitations & privacy
-No DASH/HLS streaming or external subtitle files; format support depends on device codecs. Zero permissions; videos play locally only, no data collected or uploaded.
+This update adds USB drive access on phone, tablet and TV, still with zero permissions.
+- New "🔌 USB drive" button on the home screen, top bar and Settings: plug in a USB stick or portable drive, grant it once in the system picker, and its videos and same-name subtitles (including subfolders) are remembered and scanned automatically.
+- Settings has "Reopen USB drive" to rescan after re-plugging.
+- On TV/projector use the remote in the system picker; if the device has no file picker or no USB storage support, pick a video in a file manager and open it with this app.
+- AI Auto (conservative, clarity-first) / 21 manual sliders, shader super-resolution and interpolation are unchanged.
+Install: download `PurePlayer-v5.0.apk`; upgrades over older versions. Android 8.0+.
+Limitations: no DASH/HLS; AI Auto is scene analysis, not an AI model; SDR to HDR is real-time enhancement, not native HDR; USB access depends on device system support.
