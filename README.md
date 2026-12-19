@@ -1,28 +1,27 @@
-# 純淨播放器 · 纯净播放器 · Pure Player v5.0
+# 純淨播放器 · 纯净播放器 · Pure Player
+
+輕量 Android 視頻播放器，專注畫質增強同流暢播放。零權限、本機播放。
+一款轻量 Android 视频播放器，专注画质增强与流畅播放。零权限、本地播放。
+A lightweight Android video player focused on picture enhancement and smooth playback. Zero permissions, local only.
+
+**最新版本 Latest: v5.8**（普通版）· **TV 版 v1.4** · Android 8.0+ · 零權限 Zero permissions
 
 ## 繁體中文
-今次更新：新增 USB 手指讀取，手機／平板／電視都得，仍然零權限。
-- 主畫面、頂欄同設定新增「🔌 USB 手指」：插好手指或流動硬碟，喺系統選擇器授權一次，之後記住並自動掃描影片同同名字幕（包括子資料夾）。
-- 設定有「重開 USB 手指」；拔走再插返，撳一下重新掃描。
-- 電視／投影機用遙控喺系統選擇器揀；部機冇檔案選擇器或唔支援 USB 儲存時，用檔案管理員揀影片再用本 App 開啟。
-- AI 自動（保守清晰優先）／手動 21 滑桿、Shader 超解像、補幀等全部保留。
-安裝：下載 `PurePlayer-v5.0.apk`，可覆蓋舊版升級，Android 8.0+。
-限制：唔支援 DASH／HLS；AI 自動係場景分析唔係 AI 模型；SDR 轉 HDR 係即時增強唔係原生 HDR；USB 讀取視乎裝置系統支援。
+### v5.8 更新
+- HDR 保紋理 v2：白點約 0.58、高光軟肩 0.66 起、只延伸真高光，頭髮反光同白衫唔再咁易爆白；高精度 shader＋寬範圍去色帶／dither。即時 shader 增強，唔係原生 HDR。
+- HDR 關／輕／標準／強、字幕大細、夜晚模式、音量正規化、截圖分享。
+- 五個常用掣固定一列、打橫十掣一列、單次播放唔影響清單、海洋水球標誌、USB 手指／資料夾授權掃描、AI 自動／手動 21 滑桿、Shader 超解像、補幀、外掛 SRT/ASS 字幕、三語，零權限。
+安裝：去 Releases 下載 `PurePlayer-v5.8.apk` 覆蓋安裝。電視／投影機請用獨立「純淨播放器 TV」v1.4（`tv-v1.4` Release，可同普通版共存）。
+限制：唔支援 DASH／HLS；AI 自動係本機場景分析唔係 AI 模型；格式視乎裝置解碼器；影片只喺本機播放，唔收集、唔上傳資料。
 
 ## 简体中文
-本次更新：新增 USB 盘读取，手机／平板／电视都行，仍然零权限。
-- 主画面、顶栏与设置新增「🔌 USB 手指」：插好 U 盘或移动硬盘，在系统选择器授权一次，之后记住并自动扫描视频与同名字幕（含子文件夹）。
-- 设置有「重开 USB 手指」；拔下再插回，点一下重新扫描。
-- 电视／投影机用遥控在系统选择器选；设备没有文件选择器或不支持 USB 存储时，用文件管理器选视频再用本 App 打开。
-- AI 自动（保守清晰优先）／手动 21 滑杆、Shader 超分辨率、补帧等全部保留。
-安装：下载 `PurePlayer-v5.0.apk`，可覆盖旧版升级，Android 8.0+。
-限制：不支持 DASH／HLS；AI 自动是场景分析不是 AI 模型；SDR 转 HDR 是实时增强不是原生 HDR；USB 读取取决于设备系统支持。
+### v5.8 更新
+- HDR 保纹理 v2：白点约 0.58、高光软肩 0.66 起、只延伸真高光；高精度处理＋去色带／dither。实时 shader 增强，不是原生 HDR。
+- HDR 分级、字幕大小、夜晚模式、音量正规化、截图分享、USB、AI 自动／手动、三语，零权限。
+安装：到 Releases 下载 `PurePlayer-v5.8.apk` 覆盖安装。电视请用独立 TV 版 v1.4。
 
 ## English
-This update adds USB drive access on phone, tablet and TV, still with zero permissions.
-- New "🔌 USB drive" button on the home screen, top bar and Settings: plug in a USB stick or portable drive, grant it once in the system picker, and its videos and same-name subtitles (including subfolders) are remembered and scanned automatically.
-- Settings has "Reopen USB drive" to rescan after re-plugging.
-- On TV/projector use the remote in the system picker; if the device has no file picker or no USB storage support, pick a video in a file manager and open it with this app.
-- AI Auto (conservative, clarity-first) / 21 manual sliders, shader super-resolution and interpolation are unchanged.
-Install: download `PurePlayer-v5.0.apk`; upgrades over older versions. Android 8.0+.
-Limitations: no DASH/HLS; AI Auto is scene analysis, not an AI model; SDR to HDR is real-time enhancement, not native HDR; USB access depends on device system support.
+### What's new in v5.8
+- Highlight-safe HDR v2: ~0.58 white point, soft shoulder from 0.66, true highlights only, high-precision deband/dither. Real-time shader enhancement, not native HDR.
+- HDR levels, subtitle size, night mode, volume normalisation, screenshot share, USB, AI Auto/Manual, trilingual UI, zero permissions.
+Install `PurePlayer-v5.8.apk` from Releases. For TV/projector use the separate Pure Player TV v1.4 (`tv-v1.4` release).
